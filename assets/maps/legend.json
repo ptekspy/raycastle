@@ -1,0 +1,53 @@
+{
+  "entries": [
+    {
+      "color": "#000000",
+      "kind": "floor"
+    },
+    {
+      "color": "#ffffff",
+      "kind": "wall",
+      "wallType": 1
+    },
+    {
+      "color": "#b04020",
+      "kind": "wall",
+      "wallType": 2
+    },
+    {
+      "color": "#806040",
+      "kind": "wall",
+      "wallType": 3
+    },
+    {
+      "color": "#4060c0",
+      "kind": "wall",
+      "wallType": 4
+    },
+    {
+      "color": "#ffff00",
+      "kind": "door",
+      "doorType": 1
+    },
+    {
+      "color": "#ff00ff",
+      "kind": "sprite",
+      "sprite": "barrel"
+    },
+    {
+      "color": "#00ffff",
+      "kind": "sprite",
+      "sprite": "pillar"
+    },
+    {
+      "color": "#ff8000",
+      "kind": "sprite",
+      "sprite": "lamp"
+    },
+    {
+      "color": "#00ff00",
+      "kind": "player",
+      "facing": "east"
+    }
+  ]
+}

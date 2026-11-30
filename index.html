@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Raycastle viewer</title>
+    <link rel="stylesheet" href="/src/web/style.css" />
+  </head>
+  <body>
+    <header class="toolbar">
+      <h1>Raycastle</h1>
+      <label>
+        Scene
+        <select id="scene-picker" aria-label="Scene"></select>
+      </label>
+      <label>
+        Resolution
+        <select id="resolution-picker" aria-label="Resolution">
+          <option value="320x200">320 x 200</option>
+          <option value="480x300">480 x 300</option>
+          <option value="640x400">640 x 400</option>
+        </select>
+      </label>
+      <label class="check"><input id="tour-toggle" type="checkbox" /> Play camera path</label>
+      <span id="fps" class="fps" aria-live="off">-- fps</span>
+    </header>
+
+    <main class="stage">
+      <section class="view">
+        <canvas id="view" width="320" height="200" tabindex="0" aria-label="3D view"></canvas>
+        <p id="notice" class="notice" hidden></p>
+      </section>
+      <aside class="side">
+        <canvas id="minimap" width="192" height="192" aria-label="Minimap"></canvas>
+        <fieldset id="features" class="features">
+          <legend>Features</legend>
+        </fieldset>
+        <dl class="keys">
+          <dt>W S / up down</dt>
+          <dd>move</dd>
+          <dt>A D</dt>
+          <dd>strafe</dd>
+          <dt>Q E / left right</dt>
+          <dd>turn</dd>
+          <dt>Space</dt>
+          <dd>use door</dd>
+          <dt>R F, T G</dt>
+          <dd>terrain: climb, look</dd>
+        </dl>
+      </aside>
+    </main>
+    <script type="module" src="/src/web/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,62 @@
+{
+  "scenes": [
+    {
+      "id": "flat-keep",
+      "title": "Keep (flat walls)",
+      "file": "scenes/flat-keep.json",
+      "requires": []
+    },
+    {
+      "id": "flat-maze",
+      "title": "Maze (flat walls)",
+      "file": "scenes/flat-maze.json",
+      "requires": []
+    },
+    {
+      "id": "textured-keep",
+      "title": "Keep (textured walls)",
+      "file": "scenes/textured-keep.json",
+      "requires": [
+        "textures"
+      ]
+    },
+    {
+      "id": "tiled-keep",
+      "title": "Keep (floor and ceiling)",
+      "file": "scenes/tiled-keep.json",
+      "requires": [
+        "textures",
+        "floorCeiling"
+      ]
+    },
+    {
+      "id": "courtyard",
+      "title": "Courtyard (sprites)",
+      "file": "scenes/courtyard.json",
+      "requires": [
+        "textures",
+        "floorCeiling",
+        "sprites"
+      ]
+    },
+    {
+      "id": "gatehouse",
+      "title": "Gatehouse (doors)",
+      "file": "scenes/gatehouse.json",
+      "requires": [
+        "textures",
+        "floorCeiling",
+        "sprites",
+        "doors"
+      ]
+    },
+    {
+      "id": "valley",
+      "title": "Valley fly-over (terrain)",
+      "file": "scenes/valley.json",
+      "requires": [
+        "terrain"
+      ]
+    }
+  ]
+}

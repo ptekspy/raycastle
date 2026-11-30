@@ -1,0 +1,28 @@
+{
+  "name": "raycastle",
+  "version": "0.1.0",
+  "description": "A CPU-only software raycaster that turns images into 3D scenes.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc --noEmit -p tsconfig.json",
+    "build:web": "vite build",
+    "dev": "vite",
+    "generate": "tsx scripts/generate-assets.ts",
+    "render": "tsx src/cli/main.ts render",
+    "golden": "tsx src/cli/main.ts golden",
+    "bench": "tsx src/cli/main.ts bench",
+    "term": "tsx src/cli/main.ts term",
+    "inspect": "tsx src/cli/main.ts inspect"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.0"
+  }
+}

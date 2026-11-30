@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "name": "Tiled keep",
+  "type": "grid",
+  "fov": 66,
+  "map": {
+    "image": "maps/keep.png",
+    "legend": "maps/legend.json"
+  },
+  "walls": {
+    "1": {
+      "color": "#9a9aa2",
+      "texture": "textures/stone.png"
+    },
+    "2": {
+      "color": "#a8452f",
+      "texture": "textures/brick.png"
+    },
+    "3": {
+      "color": "#96693c",
+      "texture": "textures/wood.png"
+    },
+    "4": {
+      "color": "#4a66b8",
+      "texture": "textures/stone.png"
+    }
+  },
+  "doors": {},
+  "sprites": {},
+  "floor": {
+    "color": "#5a544e",
+    "texture": "textures/floor.png",
+    "textureScale": 2
+  },
+  "ceiling": {
+    "color": "#3c3644",
+    "texture": "textures/ceiling.png",
+    "textureScale": 2
+  },
+  "lighting": {
+    "sideShade": 0.72,
+    "fog": {
+      "color": "#0c0c12",
+      "start": 3,
+      "end": 16
+    }
+  },
+  "path": {
+    "interpolation": "linear",
+    "keyframes": [
+      {
+        "t": 0,
+        "x": 1.5,
+        "y": 1.5,
+        "angle": 0
+      },
+      {
+        "t": 2.4,
+        "x": 7.5,
+        "y": 1.5,
+        "angle": 0
+      },
+      {
+        "t": 2.8,
+        "x": 7.5,
+        "y": 1.5,
+        "angle": 90
+      },
+      {
+        "t": 4,
+        "x": 7.5,
+        "y": 4.5,
+        "angle": 90
+      },
+      {
+        "t": 4.4,
+        "x": 7.5,
+        "y": 4.5,
+        "angle": 0
+      },
+      {
+        "t": 5.6,
+        "x": 10.5,
+        "y": 4.5,
+        "angle": 0
+      },
+      {
+        "t": 6,
+        "x": 10.5,
+        "y": 4.5,
+        "angle": 90
+      },
+      {
+        "t": 7.2,
+        "x": 10.5,
+        "y": 7.5,
+        "angle": 90
+      },
+      {
+        "t": 7.6,
+        "x": 10.5,
+        "y": 7.5,
+        "angle": 0
+      },
+      {
+        "t": 10.4,
+        "x": 17.5,
+        "y": 7.5,
+        "angle": 0
+      },
+      {
+        "t": 10.8,
+        "x": 17.5,
+        "y": 7.5,
+        "angle": -90
+      },
+      {
+        "t": 12.8,
+        "x": 17.5,
+        "y": 2.5,
+        "angle": -90
+      },
+      {
+        "t": 13.2,
+        "x": 17.5,
+        "y": 2.5,
+        "angle": 90
+      },
+      {
+        "t": 15.6,
+        "x": 17.5,
+        "y": 8.5,
+        "angle": 90
+      },
+      {
+        "t": 16,
+        "x": 17.5,
+        "y": 8.5,
+        "angle": 180
+      },
+      {
+        "t": 20.8,
+        "x": 5.5,
+        "y": 8.5,
+        "angle": 180
+      },
+      {
+        "t": 21.2,
+        "x": 5.5,
+        "y": 8.5,
+        "angle": 90
+      },
+      {
+        "t": 22.8,
+        "x": 5.5,
+        "y": 12.5,
+        "angle": 90
+      },
+      {
+        "t": 23.2,
+        "x": 5.5,
+        "y": 12.5,
+        "angle": 0
+      },
+      {
+        "t": 27.6,
+        "x": 16.5,
+        "y": 12.5,
+        "angle": 0
+      }
+    ],
+    "events": []
+  }
+}

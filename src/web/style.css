@@ -1,0 +1,157 @@
+:root {
+  color-scheme: dark;
+  --bg: #121218;
+  --panel: #1c1c26;
+  --line: #34344a;
+  --text: #e4e4ee;
+  --muted: #9a9ab0;
+  --accent: #6fd08c;
+  --warn: #e8b04a;
+  font-family: system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.6rem 1rem;
+  background: var(--panel);
+  border-bottom: 1px solid var(--line);
+}
+
+.toolbar h1 {
+  margin: 0 0.5rem 0 0;
+  font-size: 1.1rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.toolbar label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.toolbar select {
+  padding: 0.25rem 0.4rem;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+
+.fps {
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+  font-family: ui-monospace, monospace;
+  color: var(--accent);
+}
+
+.stage {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem;
+  align-items: flex-start;
+}
+
+.view {
+  flex: 1 1 480px;
+  min-width: 0;
+}
+
+#view {
+  display: block;
+  width: 100%;
+  max-width: 960px;
+  height: auto;
+  background: #000;
+  border: 1px solid var(--line);
+  image-rendering: pixelated;
+}
+
+#view:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.notice {
+  max-width: 960px;
+  margin: 0.6rem 0 0;
+  padding: 0.5rem 0.75rem;
+  border-left: 3px solid var(--warn);
+  background: var(--panel);
+  font-size: 0.85rem;
+}
+
+.side {
+  flex: 0 0 208px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+#minimap {
+  width: 192px;
+  height: 192px;
+  border: 1px solid var(--line);
+  image-rendering: pixelated;
+}
+
+.features {
+  margin: 0;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  font-size: 0.85rem;
+}
+
+.features label {
+  display: block;
+  padding: 0.15rem 0;
+}
+
+.features label.unavailable {
+  color: var(--muted);
+  text-decoration: line-through;
+}
+
+.keys {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.2rem 0.75rem;
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.keys dt {
+  font-family: ui-monospace, monospace;
+  color: var(--text);
+}
+
+.keys dd {
+  margin: 0;
+}
+
+@media (max-width: 720px) {
+  .side {
+    flex-direction: row;
+    flex: 1 1 100%;
+    flex-wrap: wrap;
+  }
+}
